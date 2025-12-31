@@ -1,0 +1,7 @@
+resemblyzer
+# numpy
+# scipy
+# soundfile
+# scikit-learn
+# streamlit
+# Note: resemblyzer depends on torch. Install torch separately depending on your CUDA / CPU setup.
